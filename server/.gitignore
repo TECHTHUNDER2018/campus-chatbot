@@ -1,0 +1,8 @@
+# Ignore the folder containing all installed packages
+node_modules
+
+# CRITICAL: Ignore the file containing your secret keys
+.env
+
+# Ignore the folder containing the raw credentials file
+/config
